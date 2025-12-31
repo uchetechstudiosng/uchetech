@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uchetech Studios - Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css">
+    <style>
+        .typed-cursor { color: #fff; }
+        .service-card { transition: transform 0.3s, box-shadow 0.3s; }
+        .service-card:hover { transform: translateY(-10px); box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); }
+        .portfolio-card { transition: transform 0.3s; }
+        .portfolio-card:hover { transform: scale(1.05); }
+        .bg-gradient-hero { background: linear-gradient(135deg, #1E3A8A, #10B981); }
+        .slick-prev, .slick-next { font-size: 0; line-height: 0; position: absolute; top: 50%; transform: translateY(-50%); cursor: pointer; border: none; width: 40px; height: 40px; background: rgba(0, 0, 0, 0.5); color: white; border-radius: 50%; }
+        .slick-prev { left: 10px; }
+        .slick-next { right: 10px; }
+        .slick-prev:before { content: '←'; font-size: 20px; }
+        .slick-next:before { content: '→'; font-size: 20px; }
+        .back-to-top { position: fixed; bottom: 20px; right: 20px; background: #10B981; color: white; padding: 10px; border-radius: 50%; display: none; }
+        .back-to-top.show { display: block; }
+    </style>
+</head>
+<body class="font-sans text-gray-900">
+    <!-- Hero Section -->
+    <header class="bg-gradient-hero text-white py-20 relative overflow-hidden">
+        <div class="container mx-auto text-center px-4">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Empowering Brands & Creatives with Digital Solutions</h1>
+            <p class="text-lg md:text-xl mb-8 typed-text"></p>
+            <div class="flex justify-center gap-4">
+                <a href="#contact" class="bg-white text-green-600 font-semibold py-3 px-6 rounded-lg hover:bg-gray-100 transition">Get Started</a>
+                <a href="#services" class="border-2 border-white text-white font-semibold py-3 px-6 rounded-lg hover:bg-white hover:text-green-600 transition">View Services</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-8">Who We Are</h2>
+            <p class="text-lg text-center max-w-3xl mx-auto">Uchetech Studios is a creative digital agency based in Abuja, Nigeria. We specialize in branding, website development, AI-driven content creation, graphics design, video editing, and digital training. Whether you’re a business owner, content creator, or aspiring digital professional, our studio provides the tools and expertise to help you grow.</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Our Services</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="service-card bg-white p-6 rounded-lg shadow-md">
+                    <svg class="w-12 h-12 mb-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <h3 class="text-xl font-semibold mb-4">Branding & Design</h3>
+                    <p>We craft unique logos, visual identities, and brand strategies that make your business unforgettable.</p>
+                </div>
+                <div class="service-card bg-white p-6 rounded-lg shadow-md">
+                    <svg class="w-12 h-12 mb-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-6h6v6m-6 0h6m4 0h-4m-6 0H5m-1-5h16"></path></svg>
+                    <h3 class="text-xl font-semibold mb-4">Website Development</h3>
+                    <p>Professional websites and landing pages that are fast, secure, and mobile-friendly.</p>
+                </div>
+                <div class="service-card bg-white p-6 rounded-lg shadow-md">
+                    <svg class="w-12 h-12 mb-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                    <h3 class="text-xl font-semibold mb-4">Digital Content Creation</h3>
+                    <p>From social media graphics to promotional videos, we create content that drives engagement.</p>
+                </div>
+                <div class="service-card bg-white p-6 rounded-lg shadow-md">
+                    <svg class="w-12 h-12 mb-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                    <h3 class="text-xl font-semibold mb-4">Training & Mentorship</h3>
+                    <p>We train students, professionals, and entrepreneurs in digital skills—from AI content creation to virtual assistance and website building.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Recent Projects</h2>
+            <div class="portfolio-slider">
+                <div class="portfolio-card bg-white p-4 rounded-lg shadow-md mx-2">
+                    <img src="https://via.placeholder.com/300x200" alt="Edy's Variety Stores" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-lg font-semibold">Edy's Variety Stores</h3>
+                    <p>Brand identity and website for a retail business.</p>
+                    <a href="#" class="text-green-600 hover:underline">View Case Study</a>
+                </div>
+                <div class="portfolio-card bg-white p-4 rounded-lg shadow-md mx-2">
+                    <img src="https://via.placeholder.com/300x200" alt="Mandy" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-lg font-semibold">Mandy</h3>
+                    <p>Logo design and social media content for a fashion brand.</p>
+                    <a href="#" class="text-green-600 hover:underline">View Case Study</a>
+                </div>
+                <div class="portfolio-card bg-white p-4 rounded-lg shadow-md mx-2">
+                    <img src="https://via.placeholder.com/300x200" alt="Perfumes Retail" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-lg font-semibold">Perfumes & Fabrics</h3>
+                    <p>Branding for a luxury retail store in Abuja.</p>
+                    <a href="#" class="text-green-600 hover:underline">View Case Study</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Why Choose Uchetech Studios?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <h3 class="text-lg font-semibold mb-2">Creative & Innovative Solutions</h3>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-lg font-semibold mb-2">Hands-On Digital Training</h3>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-lg font-semibold mb-2">Client-Centered Approach</h3>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-lg font-semibold mb-2">Affordable & Flexible Packages</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">What Our Clients Say</h2>
+            <div class="testimonial-slider max-w-2xl mx-auto">
+                <div class="bg-white p-6 rounded-lg shadow-md mx-2 text-center">
+                    <p class="text-lg italic">"Uchetech Studios helped me build my brand from scratch. Their training and services are top-notch!"</p>
+                    <p class="mt-4 font-semibold">– Client Feedback</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md mx-2 text-center">
+                    <p class="text-lg italic">"The website they built for us is fast and user-friendly. Highly recommend!"</p>
+                    <p class="mt-4 font-semibold">– Business Owner</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md mx-2 text-center">
+                    <p class="text-lg italic">"Their digital training transformed my career. Amazing team!"</p>
+                    <p class="mt-4 font-semibold">– Aspiring Professional</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gradient-hero text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-8">Let’s Help You Elevate Your Brand and Skills</h2>
+            <div class="flex justify-center gap-4">
+                <a href="mailto:uchetechstudios@gmail.com" class="bg-white text-green-600 font-semibold py-3 px-6 rounded-lg hover:bg-gray-100 transition">Contact Us</a>
+                <a href="#contact" class="border-2 border-white text-white font-semibold py-3 px-6 rounded-lg hover:bg-white hover:text-green-600 transition">Book a Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-xl font-bold mb-4">Stay Connected</h3>
+            <form class="max-w-md mx-auto mb-6">
+                <div class="flex gap-2">
+                    <input type="email" placeholder="Enter your email" class="w-full p-2 rounded-lg text-gray-900">
+                    <button type="submit" class="bg-green-600 text-white py-2 px-4 rounded-lg hover:bg-green-700">Subscribe</button>
+                </div>
+            </form>
+            <p class="mb-4">Location: Jikwoyi, Abuja, Nigeria</p>
+            <p class="mb-4">Phone: 07040996704 | 08116832891</p>
+            <p class="mb-4">Email: <a href="mailto:uchetechstudios@gmail.com" class="underline">uchetechstudios@gmail.com</a></p>
+            <div class="flex justify-center gap-4">
+                <a href="#" class="hover:text-gray-300">Facebook</a>
+                <a href="#" class="hover:text-gray-300">Instagram</a>
+                <a href="#" class="hover:text-gray-300">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top">↑</a>
+
+    <script>
+        // Typewriter effect
+        new Typed('.typed-text', {
+            strings: ["At Uchetech Studios, we transform ideas into reality—offering top-notch branding, web development, digital content creation, and professional training to help you stand out in today’s competitive market."],
+            typeSpeed: 20,
+            showCursor: true
+        });
+
+        // Portfolio slider
+        $('.portfolio-slider').slick({
+            slidesToShow: 3,
+            slidesToScroll: 1,
+            autoplay: true,
+            autoplaySpeed: 3000,
+            responsive: [
+                { breakpoint: 1024, settings: { slidesToShow: 2 } },
+                { breakpoint: 600, settings: { slidesToShow: 1 } }
+            ]
+        });
+
+        // Testimonial slider
+        $('.testimonial-slider').slick({
+            slidesToShow: 1,
+            slidesToScroll: 1,
+            autoplay: true,
+            autoplaySpeed: 4000,
+            dots: true
+        });
+
+        // Back to top button
+        window.addEventListener('scroll', () => {
+            const backToTop = document.querySelector('.back-to-top');
+            if (window.scrollY > 300) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+        });
+    </script>
+</body>
+</html>
